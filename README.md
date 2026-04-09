@@ -17,7 +17,7 @@ Projet réalisé par **Marin Vandelet**.
 
 ## Présentation du projet
 
-Ce projet a été conçu dans le cadre d'une SAE autour du développement d'une interface d'administration permettant de :
+Ce projet a été fait pour le d'une interface d'administration permettant de :
 
 - consulter les SAE MMI2 et MMI3
 - filtrer les SAE par année, semestre et tri
